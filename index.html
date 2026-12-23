@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hanu Rohan | Software &amp; AI Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header" id="header">
+      <a href="#home" class="logo">Hanu <span class="gradient-text">Rohan</span></a>
+
+      <button
+        type="button"
+        id="menu-icon"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <i class="bx bx-menu"></i>
+      </button>
+
+      <nav class="navbar" id="navbar" aria-label="Primary navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects &amp; Courses</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a href="#contact" class="gradient-btn">Contact Me</a>
+    </header>
+
+    <main>
+      <section class="home" id="home">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+
+        <div class="home-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to Software &amp; AI Opportunities
+          </div>
+
+          <h1>It's <span class="brick-gradient">Rohan</span></h1>
+          <h3 class="course-animation">
+            I'm a&nbsp;<span id="typing" class="brick-gradient"></span>
+          </h3>
+
+          <p>
+            Computer Science graduate and software developer focused on
+            algorithms, full-stack web engineering, and applied AI. I build
+            reliable, scalable applications and enjoy tackling complex real-world
+            problems.
+          </p>
+
+          <div class="social-icons">
+            <!-- Replace /dashboard with your public GitHub profile URL -->
+            <a
+              data-social="Github"
+              href="https://github.com/dashboard"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="GitHub"
+            >
+              <i class="bx bxl-github"></i>
+            </a>
+            <a
+              data-social="Linkedin"
+              href="https://www.linkedin.com/in/hanu-rohan-0876b228b/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn"
+            >
+              <i class="bx bxl-linkedin-square"></i>
+            </a>
+            <a
+              data-social="Instagram"
+              href="https://www.instagram.com/the_real__rohan/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram"
+            >
+              <i class="bx bxl-instagram"></i>
+            </a>
+            <a
+              data-social="X"
+              href="https://x.com/HanuRohan2"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="X"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M20.7 3H17.6L12.4 9.4 6.9 3H3l7.5 8.4L3 21h3.1l5.8-6.9 5.7 6.9h3.1L14.9 12.4 20.7 3Z"
+                />
+              </svg>
+            </a>
+          </div>
+
+          <div class="btn-group">
+            <a href="#contact" class="btn">Hire Me</a>
+            <a href="#projects" class="btn btn-outline">View Projects</a>
+          </div>
+        </div>
+
+        <div class="home-img reveal">
+          <div class="hero-img-ring">
+            <img src="Image.jpg" alt="Hanu Rohan" />
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="about-img reveal">
+          <img src="src.webp" alt="Developer workspace illustration" />
+        </div>
+
+        <div class="about-content reveal">
+          <span class="section-eyebrow">Who I Am</span>
+          <h2>About <span class="gradient-text">Me</span></h2>
+          <p>
+            I'm a Computer Science and Engineering graduate with a strong
+            curiosity for both software systems and applied science. Whether I'm
+            architecting a full-stack web application, training reinforcement
+            learning agents, or experimenting with new AI workflows, I enjoy
+            turning messy problems into clean, practical solutions.
+          </p>
+          <p>
+            My focus sits where solid software engineering meets intelligent
+            automation—pairing analytical rigor with thoughtful, usable design.
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-value">8.97</span>
+              <span class="stat-label">B.Tech / B.E. CSE CGPA</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">Full-Stack</span>
+              <span class="stat-label">Web &amp; Backend Systems</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">AI / ML</span>
+              <span class="stat-label">Deep Learning &amp; RL</span>
+            </div>
+          </div>
+
+          <div class="btn-group">
+            <a href="#projects" class="btn">Explore Work</a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">What I Do</span>
+          <h2 class="heading">Core <span class="gradient-text">Services</span></h2>
+        </div>
+
+        <div class="services-container">
+          <article class="service-box reveal">
+            <div class="service-icon">
+              <i class="bx bx-layer"></i>
+            </div>
+            <h4>Full Stack Developer</h4>
+            <p>
+              End-to-end responsive web apps with clean UI architecture, REST
+              APIs, databases, and scalable deployment pipelines.
+            </p>
+            <div class="tag-list">
+              <span>React</span>
+              <span>Node.js</span>
+              <span>SQL</span>
+              <span>Firebase</span>
+            </div>
+          </article>
+
+          <article class="service-box reveal">
+            <div class="service-icon">
+              <i class="bx bx-message-dots"></i>
+            </div>
+            <h4>Prompt Engineer</h4>
+            <p>
+              Designing structured prompts, evaluation workflows, and reliable
+              context pipelines that get consistent results from modern LLMs.
+            </p>
+            <div class="tag-list">
+              <span>LLMs</span>
+              <span>NLP</span>
+              <span>RAG</span>
+              <span>GenAI</span>
+            </div>
+          </article>
+
+          <article class="service-box reveal">
+            <div class="service-icon">
+              <i class="bx bx-brain"></i>
+            </div>
+            <h4>AI Developer</h4>
+            <p>
+              Building and validating machine learning, deep learning, and
+              reinforcement learning models for real-world predictive tasks.
+            </p>
+            <div class="tag-list">
+              <span>Python</span>
+              <span>PyTorch</span>
+              <span>TensorFlow</span>
+              <span>OpenAI Gym</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects" id="projects">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Selected Work &amp; Learning</span>
+          <h2 class="heading">Projects &amp; <span class="gradient-text">Courses</span></h2>
+        </div>
+
+        <h3 class="sub-heading reveal">Featured Projects</h3>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-media project-media--logo">
+              <img src="Logo.jpg" alt="Moon Light Travels Logo" />
+            </div>
+            <div class="project-body">
+              <div class="tag-list">
+                <span>Web Dev</span>
+                <span>Custom UI</span>
+                <span>Responsive</span>
+              </div>
+              <h4>Moon Light Travels</h4>
+              <p>
+                Custom-built business website designed for a local passenger
+                transport company with clear fleet and booking information.
+              </p>
+              <a
+                href="https://moonlighttravelskaraikal.on.drv.tw/"
+                class="card-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Visit Live Site <i class="bx bx-right-arrow-alt"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-media">
+              <img src="images.jfif" alt="Lunar Lander simulation preview" />
+            </div>
+            <div class="project-body">
+              <div class="tag-list">
+                <span>Python</span>
+                <span>DQN</span>
+                <span>OpenAI Gym</span>
+              </div>
+              <h4>Lunar Lander (RL - Colab)</h4>
+              <p>
+                Trained a Deep Q-Network reinforcement learning agent in Google
+                Colab to land the spacecraft smoothly inside the target zone.
+              </p>
+              <button
+                type="button"
+                class="card-link card-link-btn"
+                data-open-modal="lunar-modal"
+              >
+                Watch Demo &amp; Code <i class="bx bx-play-circle"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="sub-heading reveal">Courses &amp; Certifications</h3>
+        <div class="courses-grid">
+          <article class="course-card reveal">
+            <div class="course-logo">
+              <img src="microsoft_PNG13.webp" alt="Microsoft Logo" />
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span class="course-issuer">Microsoft &amp; LinkedIn</span>
+                <span class="course-badge">Completed</span>
+              </div>
+              <h4>Career Essentials in Generative AI</h4>
+              <p>Foundations of generative models, responsible AI, and applied workflows.</p>
+            </div>
+          </article>
+
+          <article class="course-card reveal">
+            <div class="course-logo">
+              <img src="Infosys.webp" alt="Infosys Logo" />
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span class="course-issuer">Infosys</span>
+                <span class="course-badge">Completed</span>
+              </div>
+              <h4>Principles of AI</h4>
+              <p>Core artificial intelligence principles, search, reasoning, and real-world use cases.</p>
+            </div>
+          </article>
+
+          <article class="course-card reveal">
+            <div class="course-logo">
+              <img src="Infosys.webp" alt="Infosys Logo" />
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span class="course-issuer">Infosys</span>
+                <span class="course-badge">Completed</span>
+              </div>
+              <h4>AI Primer</h4>
+              <p>Machine learning algorithms, supervised pipelines, and neural network fundamentals.</p>
+            </div>
+          </article>
+
+          <article class="course-card reveal">
+            <div class="course-logo">
+              <img src="Internshala.webp" alt="Internshala Logo" />
+            </div>
+            <div class="course-body">
+              <div class="course-meta">
+                <span class="course-issuer">Internshala Trainings</span>
+                <span class="course-badge">Completed</span>
+              </div>
+              <h4>Web Development (8 Weeks)</h4>
+              <p>Hands-on training covering HTML, CSS, Bootstrap, JavaScript, PHP, and React.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Let's Build Together</span>
+          <h2 class="heading">Contact <span class="gradient-text">Me</span></h2>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <h3>Have a project or role in mind?</h3>
+            <p>
+              I'm open to software engineering, full-stack development, and AI/ML
+              opportunities. Send a message using the form or reach out directly
+              on LinkedIn or X.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-detail-item">
+                <i class="bx bx-map"></i>
+                <span>Karaikal, Puducherry, India</span>
+              </div>
+              <div class="contact-detail-item">
+                <i class="bx bxl-linkedin-square"></i>
+                <a
+                  href="https://www.linkedin.com/in/hanu-rohan-0876b228b/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  linkedin.com/in/hanu-rohan-0876b228b
+                </a>
+              </div>
+              <div class="contact-detail-item">
+                <i class="bx bx-code-alt"></i>
+                <a
+                  href="https://github.com/dashboard"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  GitHub Profile
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form reveal" action="#" method="post">
+            <div class="form-row">
+              <input
+                type="text"
+                name="name"
+                placeholder="Full Name"
+                aria-label="Full Name"
+                required
+              />
+              <input
+                type="email"
+                name="email"
+                placeholder="Email Address"
+                aria-label="Email Address"
+                required
+              />
+            </div>
+
+            <div class="form-row">
+              <input
+                type="tel"
+                name="phone"
+                placeholder="Phone Number (optional)"
+                aria-label="Phone Number"
+              />
+              <input
+                type="text"
+                name="subject"
+                placeholder="Subject"
+                aria-label="Subject"
+              />
+            </div>
+
+            <textarea
+              name="message"
+              id="message"
+              placeholder="Tell me about your project or opportunity..."
+              aria-label="Your Message"
+              rows="6"
+              required
+            ></textarea>
+
+            <button type="submit" class="btn btn-submit">
+              Send Message <i class="bx bx-send"></i>
+            </button>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <a href="#home" class="logo footer-logo">Hanu <span class="gradient-text">Rohan</span></a>
+
+        <ul class="list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects &amp; Courses</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="social-icons">
+          <a
+            data-social="Github"
+            href="https://github.com/dashboard"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+          >
+            <i class="bx bxl-github"></i>
+          </a>
+          <a
+            data-social="Linkedin"
+            href="https://www.linkedin.com/in/hanu-rohan-0876b228b/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+          >
+            <i class="bx bxl-linkedin-square"></i>
+          </a>
+          <a
+            data-social="Instagram"
+            href="https://www.instagram.com/the_real__rohan/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+          >
+            <i class="bx bxl-instagram"></i>
+          </a>
+          <a
+            data-social="X"
+            href="https://x.com/HanuRohan2"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="X"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M20.7 3H17.6L12.4 9.4 6.9 3H3l7.5 8.4L3 21h3.1l5.8-6.9 5.7 6.9h3.1L14.9 12.4 20.7 3Z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <p class="copyright">&copy; 2026 Hanu Rohan. All Rights Reserved.</p>
+    </footer>
+
+    <div
+      class="modal"
+      id="lunar-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lunar-modal-title"
+      aria-hidden="true"
+    >
+      <div class="modal-content">
+        <button
+          type="button"
+          class="close"
+          data-close-modal="lunar-modal"
+          aria-label="Close modal"
+        >
+          &times;
+        </button>
+        <h3 id="lunar-modal-title">Lunar Lander Output</h3>
+        <video controls muted playsinline preload="metadata">
+          <source src="lunar-lander.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <a
+          href="https://colab.research.google.com/drive/1KApTLlEvy-NnNbMHqJBzdW6qMk6cCpoC?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn"
+        >
+          Open in Colab
+        </a>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
